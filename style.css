@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  /* High-quality background with a subtle overlay for better text contrast */
+  background: linear-gradient(rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.3)), 
+              url('backgroundImage.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.85); /* Modern Glassmorphism effect */
+  backdrop-filter: blur(15px); 
+  padding: 40px;
+  border-radius: 24px; /* Softer corners */
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15); /* Depth shadow */
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  width: 90%;
+  max-width: 480px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-5px); /* Subtle lift on hover */
+}
+
+h1 {
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 26px;
+}
+
+.search-box {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+input {
+  flex: 1; /* Makes input take remaining space */
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  font-size: 16px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+input:focus {
+    border: 1px solid #007BFF;
+}
+
+button {
+  padding: 12px 24px;
+  border: none;
+  background: #007BFF;
+  color: white;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #0056b3;
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+button:active {
+    transform: scale(0.96); /* Click animation */
+}
+
+.result {
+  margin-top: 25px;
+  text-align: left;
+  animation: fadeIn 0.5s ease; /* Smooth entry for results */
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.word {
+  font-size: 24px;
+  font-weight: 700;
+  color: #222;
+  text-transform: capitalize;
+}
+
+.phonetic {
+    color: #666;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.meaning {
+  margin-top: 12px;
+  line-height: 1.6;
+  color: #444;
+}
+
+.example {
+    font-size: 14px;
+    color: #777;
+    border-left: 3px solid #007BFF;
+    padding-left: 10px;
+    margin-top: 10px;
+}
+
+.error {
+  color: #d93025;
+  font-weight: 500;
+  margin-top: 20px;
+}
